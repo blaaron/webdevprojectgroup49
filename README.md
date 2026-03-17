@@ -1,10 +1,10 @@
 # CodeBear
 
-CodeBear is a responsive coding-learning application built with React, TypeScript, HTML, CSS, and JavaScript. The repository includes a frontend powered by Vite and an optional lightweight mock backend for local development.
+CodeBear is a responsive coding-learning application built with React, HTML, CSS, and JavaScript. The repository includes a frontend powered by Vite and an optional lightweight mock backend for local development.
 
 ## Technical alignment
 
-- Frontend: React with TypeScript, rendered in the browser with standard HTML, CSS, and JavaScript.
+- Frontend: React rendered in the browser with standard HTML, CSS, and JavaScript.
 - Optional backend: a Node.js mock API is available through `npm run mock:api`.
 - Responsive design: the UI is structured for mobile, tablet, and desktop layouts.
 - Version control: the project is managed in Git with a standard application structure.
