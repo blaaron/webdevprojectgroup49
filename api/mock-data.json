@@ -1,0 +1,53 @@
+{
+  "leaderboard": [
+    {
+      "rank": 1,
+      "name": "Maya",
+      "xp": 4820,
+      "language": "TypeScript"
+    },
+    {
+      "rank": 2,
+      "name": "Jordan",
+      "xp": 4510,
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "name": "Ivy",
+      "xp": 4275,
+      "language": "JavaScript"
+    }
+  ],
+  "quests": [
+    {
+      "id": "quest-1",
+      "title": "Complete 3 lessons",
+      "reward": 100,
+      "status": "in_progress"
+    },
+    {
+      "id": "quest-2",
+      "title": "Finish a practice challenge",
+      "reward": 75,
+      "status": "available"
+    }
+  ],
+  "languages": [
+    {
+      "id": "lang-1",
+      "name": "JavaScript",
+      "slug": "javascript"
+    },
+    {
+      "id": "lang-2",
+      "name": "Python",
+      "slug": "python"
+    },
+    {
+      "id": "lang-3",
+      "name": "TypeScript",
+      "slug": "typescript"
+    }
+  ]
+}

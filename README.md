@@ -1,73 +1,79 @@
-# Welcome to your Lovable project
+# CodeBear
 
-## Project info
+CodeBear is a responsive coding-learning application built with React, TypeScript, HTML, CSS, and JavaScript. The repository includes a frontend powered by Vite and an optional lightweight mock backend for local development.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Technical alignment
 
-## How can I edit this code?
+- Frontend: React with TypeScript, rendered in the browser with standard HTML, CSS, and JavaScript.
+- Optional backend: a Node.js mock API is available through `npm run mock:api`.
+- Responsive design: the UI is structured for mobile, tablet, and desktop layouts.
+- Version control: the project is managed in Git with a standard application structure.
 
-There are several ways of editing your application.
+## Project structure
 
-**Use Lovable**
+```text
+src/        React application source
+public/     Static assets
+api/        Serverless endpoints and mock JSON data
+scripts/    Local development scripts
+supabase/   Database migrations and edge functions
+```
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Getting started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js 18+
+- npm
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+### Install dependencies
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+npm install
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Run the frontend
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```sh
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+### Run the optional mock backend
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```sh
+npm run mock:api
+```
 
-**Use GitHub Codespaces**
+The mock API starts on `http://localhost:3001` by default.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Mock API endpoints
 
-## What technologies are used for this project?
+- `GET /health`
+- `GET /api/mock`
+- `GET /api/mock/leaderboard`
+- `GET /api/mock/quests`
+- `GET /api/mock/languages`
 
-This project is built with:
+Set a custom port with `MOCK_API_PORT` if needed.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Quality checks
 
-## How can I deploy this project?
+```sh
+npm run build
+npm run test
+```
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Git workflow
 
-## Can I connect a custom domain to my Lovable project?
+Use short-lived branches and keep commits focused by concern, for example:
 
-Yes, you can!
+```sh
+git checkout -b feat/responsive-layout
+git add .
+git commit -m "Add responsive layout refinements and mock API"
+```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Notes
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Production data currently uses the existing Supabase integration.
+- The mock API is intended for demos, local UI development, and component testing without external services.

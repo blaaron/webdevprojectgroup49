@@ -23,7 +23,7 @@ export function MainLayout() {
       <MobileHeader />
 
       <main className="lg:pl-[256px] pt-14 pb-20 lg:pt-0 lg:pb-0">
-        <div className="max-w-[1200px] mx-auto flex gap-8 p-6">
+        <div className="mx-auto flex w-full max-w-[1200px] gap-4 px-4 py-4 sm:gap-6 sm:px-6 sm:py-6 lg:gap-8">
           {/* Main Content */}
           <div className="flex-1 min-w-0">
             <Outlet />
